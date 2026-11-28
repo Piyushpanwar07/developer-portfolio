@@ -1,4 +1,3 @@
-cd ~/developer-portfolio
 cat << 'EOF' > PROGRESS.md
 # CSE103 Lab 3 Progress — Piyush Panwar
 
