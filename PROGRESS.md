@@ -6,5 +6,5 @@
 ## Platform Tracker
 
 - [x] **HackerRank:** Python Intro problems completed; Python (Basic) test passed and certificate saved to `certificates/certificate_python.pdf`
-- [ ] **LeetCode:** Problems #1 and #9 attempted with editorial review (in progress)
-- [ ] **freeCodeCamp:** Responsive Web Design — Cat Photo App and HTML recipe lab (in progress)
+- [x] **freeCodeCamp:** Responsive Web Design — Cat Photo App workshop and Masala Chai HTML recipe lab completed
+- [ ] **LeetCode:** Problems #1 (Two Sum) and #9 (Palindrome Number) attempted with editorial review (in progress)
