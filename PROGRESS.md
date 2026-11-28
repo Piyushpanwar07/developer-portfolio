@@ -1,3 +1,5 @@
+cd ~/developer-portfolio
+cat << 'EOF' > PROGRESS.md
 # CSE103 Lab 3 Progress — Piyush Panwar
 
 - **Student:** Piyush Panwar (Roll No. 2601730385, B.Tech CSE, K.R. Mangalam University)
@@ -7,4 +9,4 @@
 
 - [x] **HackerRank:** Python Intro problems completed; Python (Basic) test passed and certificate saved to `certificates/certificate_python.pdf`
 - [x] **freeCodeCamp:** Responsive Web Design — Cat Photo App workshop and Masala Chai HTML recipe lab completed
-- [ ] **LeetCode:** Problems #1 (Two Sum) and #9 (Palindrome Number) attempted with editorial review (in progress)
+- [x] **LeetCode:** Problems #1 (Two Sum) and #9 (Palindrome Number) completed with editorial review
