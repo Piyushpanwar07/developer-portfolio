@@ -1,4 +1,3 @@
-cat << 'EOF' > PROGRESS.md
 # CSE103 Lab 3 Progress — Piyush Panwar
 
 - **Student:** Piyush Panwar (Roll No. 2601730385, B.Tech CSE, K.R. Mangalam University)
